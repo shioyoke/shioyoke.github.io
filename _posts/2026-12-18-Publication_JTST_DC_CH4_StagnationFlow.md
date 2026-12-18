@@ -10,4 +10,4 @@ tags: [publication, HiTAC, Ammonia]
 
 ## リンク
 
-[J-Stage]([https://www.sciencedirect.com/science/article/pii/S0360319925040625](https://www.jstage.jst.go.jp/article/jtst/21/3/21_26-00392/_article/-char/en))
+[J-Stage](https://www.jstage.jst.go.jp/article/jtst/21/3/21_26-00392/_article/-char/en)
