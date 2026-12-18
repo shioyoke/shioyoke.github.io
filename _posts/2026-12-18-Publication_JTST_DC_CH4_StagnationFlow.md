@@ -6,8 +6,7 @@ tags: [publication, HiTAC, Ammonia]
 
 ---
 
-メタン空気予混合よどみ火炎への直流電界印加についての実験結果がEffects of DC electric fields on a premixed CH4/air flat flame
-formed in stagnation flow"というタイトルで，Journal of Thermal Science and Technologyに掲載されました
+メタン空気予混合よどみ火炎への直流電界印加についての実験結果が"Effects of DC electric fields on a premixed CH4/air flat flame formed in stagnation flow"というタイトルで，Journal of Thermal Science and Technologyに掲載されました
 
 ## リンク
 
